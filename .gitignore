@@ -14,3 +14,7 @@ reports/
 
 # added by wip-sweep v1 2026-10-13: generated dirs
 node_modules/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
